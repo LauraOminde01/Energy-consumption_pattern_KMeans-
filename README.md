@@ -20,7 +20,7 @@ data cleaning → feature engineering → clustering → interpretation.
 
 ---
 
-## 🔧 Tech Stack
+##  Tech Stack
 - Python
 - pandas, numpy
 - scikit-learn
